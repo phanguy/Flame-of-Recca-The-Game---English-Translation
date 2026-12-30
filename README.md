@@ -6,8 +6,10 @@ An English translation patch for the 2001 Game Boy Advance fighting game *Flame 
 
 | Original (Japanese) | Translated (English) |
 | :---: | :---: |
-| ![Original Title Screen](screenshots/title-jp.png) | ![Translated Title Screen](screenshots/title-en.png) |
+| ![Original Title Intro](screenshots/title-jp.png) | ![Translated Title Intro](screenshots/title-en.png) |
 | ![Original Dialogue](screenshots/dialogue-jp.png) | ![Translated Dialogue](screenshots/dialogue-en.png) |
+| ![Original Database](screenshots/database-jp.png) | ![Translated Database](screenshots/database-en.png) |
+| ![Original Kurei](screenshots/kurei-jp.png) | ![Translated Kurei](screenshots/kurei-en.png) |
 
 ## What's Translated & Updated
 
