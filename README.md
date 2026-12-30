@@ -44,7 +44,7 @@ Apply this patch to a clean, unmodified Japanese ROM matching the following No-I
 
 ## Translation & Tooling Disclosure
 
-A custom ROM analysis tool (**Rom Workbench**) was developed with AI assistance to manually inspect the ROM and locate pointer tables for both text and graphics. All Japanese text was initially translated into English using Gemini, and as a longtime fan of the series, I personally reviewed every single line afterward to verify consistency, phrasing, and accuracy to the source material. All bugs encountered during a full playthrough on real GBA hardware have been resolved.
+A custom ROM analysis tool was developed with AI assistance to manually inspect the ROM and locate pointer tables for both text and graphics. All Japanese text was initially translated into English using Gemini, and as a longtime fan of the series, I personally reviewed every single line afterward to verify consistency, phrasing, and accuracy to the source material. All bugs encountered during a full playthrough on real GBA hardware have been resolved.
 
 ## Changelog
 
