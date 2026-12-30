@@ -2,6 +2,8 @@
 
 An English translation patch for the 2001 Game Boy Advance fighting game *Flame of Recca: The Game* (烈火の炎 THE GAME).
 
+I've loved this story ever since I watched the bootleg DVDs my brother had in the 2000s. When I learned that were video games for the series of course I picked them up. Every few years I would look around to see if anyone had done a translation, and if not then I'd give it a shot myself. I always got close in some ways, but there was so much I just couldn't wrap my brain around. Now thanks to AI I can enjoy this game in it's entirety in English. This game and story means a lot to me so if you find ANY bugs then please report them and I'll fix them as soon as possible.
+
 ## Screenshots
 
 | Original (Japanese) | Translated (English) |
