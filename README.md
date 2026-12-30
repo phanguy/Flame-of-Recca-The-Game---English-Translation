@@ -1,0 +1,47 @@
+# Flame of Recca: The Game - English Translation
+
+An English translation patch for the 2001 Game Boy Advance fighting game *Flame of Recca: The Game* (烈火の炎 THE GAME).
+
+## Screenshots
+
+| Original (Japanese) | Translated (English) |
+| :---: | :---: |
+| ![Original Title Screen](screenshots/title-jp.png) | ![Translated Title Screen](screenshots/title-en.png) |
+| ![Original Dialogue](screenshots/dialogue-jp.png) | ![Translated Dialogue](screenshots/dialogue-en.png) |
+
+## What's Translated & Updated
+
+- **Full Script Translation:** All Japanese text throughout the game has been translated into English, with every single line manually reviewed for consistency and faithfulness to the original manga.
+- **Localized Graphics:** In-game Japanese graphics have been updated to English.
+- **Character Name Fixes:** Standardized in-game character names to match the source material, including **Crey → Kurei** and **Kagerou → Kagero**.
+- **Domon's Weapon Palette Swap:** Updated Domon's primary weapon color palette from gold to **silver** to match the manga, moving the original gold color to his secondary palette instead.
+- **Real Hardware Playthrough:** Played through from start to finish on real GBA hardware to catch and squash display and gameplay bugs.
+
+## Known Limitations
+
+- **Koganei's Profile Picture:** The only small detail left untouched is Koganei's weapon color in his profile portrait (which appears silver instead of gold). Modifying that specific asset cleanly proved practically impossible due to how the game handles it.
+
+## ROM Information
+
+Apply this patch to a clean, unmodified Japanese ROM matching the following No-Intro dump:
+
+- **File:** `Recca no Honoo - The Game (Japan).gba`
+- **CRC32:** `b29bee34`
+- **MD5:** `[INSERT MD5]`
+- **SHA-1:** `[INSERT SHA-1]`
+
+*(Note: No ROM files are included in this repository. You must provide your own legal backup.)*
+
+## How to Patch
+
+1. Download the latest `.zip` release from the **Releases** section on the right.
+2. Extract the `.bps` patch file.
+3. Patch your clean ROM using [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) (web-based) or [Flips (Floating IPS)](https://www.romhacking.net/utilities/1040/) (desktop).
+
+## Translation & Tooling Disclosure
+
+A custom ROM analysis tool (**Rom Workbench**) was developed with AI assistance to manually inspect the ROM and locate pointer tables for both text and graphics. All Japanese text was initially translated into English using Gemini, and as a longtime fan of the series, I personally reviewed every single line afterward to verify consistency, phrasing, and accuracy to the source material. All bugs encountered during a full playthrough on real GBA hardware have been resolved.
+
+## Changelog
+
+- **v1.0** - Initial English release.
