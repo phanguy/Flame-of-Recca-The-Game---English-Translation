@@ -30,9 +30,9 @@ I've loved this story ever since I watched the bootleg DVDs my brother had in th
 Apply this patch to a clean, unmodified Japanese ROM matching the following No-Intro dump:
 
 - **File:** `Recca no Honoo - The Game (Japan).gba`
-- **CRC32:** `b29bee34`
-- **MD5:** `[INSERT MD5]`
-- **SHA-1:** `[INSERT SHA-1]`
+- **CRC32:** `B29BEE34`
+- **MD5:** `ac593798dfb4a39c4502ba3ea9092680`
+- **SHA-1:** `35FE535E24DDDE1428D359A95BF114B0968911E9`
 
 *(Note: No ROM files are included in this repository. You must provide your own legal backup.)*
 
